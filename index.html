@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Política de privacidad de StatRig</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #172033; background: #f7fafb; }
+    body { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.65; }
+    main { background: #fff; border-radius: 22px; padding: 28px; box-shadow: 0 10px 35px #17374918; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 1.6em; }
+    a { color: #087f5b; }
+    .summary { padding: 14px 16px; border-radius: 14px; background: #e9f8f1; }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #e9f4f0; background: #07131f; }
+      main { background: #102532; box-shadow: none; }
+      .summary { background: #173d32; }
+      a { color: #69d6a8; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad de StatRig</h1>
+  <p>Última actualización: 2026-08-20</p>
+  <p class="summary"><strong>Resumen:</strong> StatRig no incluye publicidad,
+  analítica ni telemetría por defecto. Su función principal es comunicar este
+  dispositivo con una computadora que el usuario autoriza.</p>
+
+  <h2>Responsable y contacto</h2>
+  <p>David, con contacto en <a href="mailto:gamedash.soporte@gmail.com">gamedash.soporte@gmail.com</a>, es
+  responsable de StatRig. País del responsable: México.</p>
+
+  <h2>Cómo funciona</h2>
+  <p>StatRig conecta un teléfono o tableta con una computadora autorizada que
+  ejecuta GameDash PC. La aplicación muestra métricas y paneles, y transmite a
+  esa computadora las acciones que el usuario elige.</p>
+
+  <h2>Datos utilizados</h2>
+  <ul>
+    <li>Un token y datos técnicos para emparejar y autenticar los dispositivos.</li>
+    <li>La dirección, nombre, versión, plataforma y estado de la PC configurada.</li>
+    <li>Métricas del sistema, estado multimedia, integraciones y diagnósticos.</li>
+    <li>La ubicación buscada por el usuario cuando activa el panel Tiempo.</li>
+    <li>Datos de un QR de emparejamiento y fotogramas cuando el usuario activa Cámara para OBS.</li>
+    <li>Preferencias, diseños y perfiles visuales creados por el usuario.</li>
+  </ul>
+
+  <h2>Finalidades</h2>
+  <p>Los datos se usan para conectar dispositivos, mostrar información, ejecutar
+  controles solicitados, personalizar la interfaz y resolver problemas. StatRig
+  no vende datos personales.</p>
+
+  <h2>Red local y dispositivos cercanos</h2>
+  <p>Android puede solicitar el permiso Dispositivos cercanos cuando el usuario
+  busca, empareja o conecta una PC en su propia red. StatRig declara este
+  permiso con <em>neverForLocation</em>: se utiliza únicamente para descubrir y
+  comunicarse con GameDash PC, no para obtener la ubicación del teléfono. La
+  demostración, el diseño de paneles y otras funciones sin conexión permanecen
+  disponibles si el usuario no concede el permiso.</p>
+
+  <h2>Cámara</h2>
+  <p>La cámara solo se inicia después de una acción y un permiso explícitos. Al
+  escanear un QR, la imagen se procesa en el teléfono para obtener los datos de
+  emparejamiento y no se guarda. En Cámara para OBS, la aplicación Android
+  mantiene cada fotograma en memoria el tiempo necesario para enviarlo a la PC
+  y no lo guarda como archivo. GameDash PC u OBS pueden procesar o grabar la
+  imagen si el usuario configura esas funciones. La transmisión termina al
+  detener o cerrar Cámara para OBS.</p>
+
+  <h2>Tiempo y servicios externos</h2>
+  <p>Cuando se usa Tiempo, la ubicación elegida se envía a GameDash PC y este
+  consulta Open-Meteo. El servicio puede recibir la dirección IP pública de la
+  conexión de la PC y los parámetros de la consulta. Consulta los
+  <a href="https://open-meteo.com/en/terms">términos y privacidad de Open-Meteo</a>.
+  Integraciones opcionales como Discord u OBS se comunican con esos productos
+  solo cuando el usuario las configura; también se aplican sus políticas
+  respectivas. La edición distribuida por Google Play no muestra ni configura
+  chats de Twitch o YouTube.</p>
+
+  <h2>Almacenamiento, seguridad y retención</h2>
+  <p>El token de emparejamiento se cifra mediante Android Keystore. La edición de
+  Google Play de StatRig exige HTTPS para comunicarse con GameDash PC. GameDash PC genera
+  un certificado local propio y el QR transmite su huella criptográfica; la
+  aplicación solo acepta ese certificado para la computadora emparejada. Las
+  preferencias se almacenan en el dispositivo hasta que el usuario restablece o
+  borra los datos de la aplicación. Los reportes de soporte solo se exportan
+  mediante una acción manual. Los dispositivos autorizados y registros de la PC
+  permanecen hasta que el usuario los revoca o elimina en GameDash PC.</p>
+
+  <h2>Compartición</h2>
+  <p>StatRig comparte datos únicamente con la PC autorizada y con los servicios
+  opcionales descritos cuando son necesarios para una función elegida. No existe
+  transferencia automática a servidores de analítica o publicidad del
+  desarrollador.</p>
+
+  <h2>Control y eliminación</h2>
+  <p>El usuario puede desactivar paneles, detener la cámara, desemparejar el
+  teléfono, borrar los datos de Android y revocar dispositivos en GameDash PC.
+  Para solicitar información o eliminación relacionada con el responsable,
+  escribe a <a href="mailto:gamedash.soporte@gmail.com">gamedash.soporte@gmail.com</a>.</p>
+
+  <h2>Público</h2>
+  <p>StatRig es una herramienta general para personas que administran su propia
+  computadora y no está diseñada específicamente para niños. Si cambia el público
+  objetivo, esta política y las declaraciones de Google Play se actualizarán.</p>
+
+  <h2>Cambios</h2>
+  <p>Los cambios se publicarán en esta misma dirección con una nueva fecha de
+  actualización.</p>
+</main>
+</body>
+</html>
